@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<hotpot-jmatch-file>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <rdf:Description rdf:about="">
+    <dc:creator>Nope</dc:creator>
+    <dc:title>&amp;#x81FA;&amp;#x7063;&amp;#x6B77;&amp;#x53F2;&amp;#x914D;&amp;#x5C0D;&amp;#x984C;&amp;#x6E2C;&amp;#x9A57;&amp;#x4E8C;</dc:title>
+  </rdf:Description>
+</rdf:RDF><version>7</version>
+
+<data>
+<title>&amp;#x81FA;&amp;#x7063;&amp;#x6B77;&amp;#x53F2;&amp;#x914D;&amp;#x5C0D;&amp;#x984C;&amp;#x6E2C;&amp;#x9A57;&amp;#x4E8C;</title>
+
+<timer><seconds>60</seconds><include-timer>0</include-timer></timer>
+
+<reading>
+<include-reading>0</include-reading>
+<reading-title></reading-title>
+<reading-text></reading-text>
+
+</reading>
+
+<matching-exercise>
+<default-right-item>&amp;#x7B54;&amp;#x6848;&amp;#x662F;</default-right-item>
+
+<pair>
+<left-item><text>&amp;#x9577;&amp;#x6FF1;&amp;#x6587;&amp;#x5316; &amp;#x4EE3;&amp;#x8868;&amp;#x7279;&amp;#x5FB5;&amp;#x8207;&amp;#x907A;&amp;#x5740;</text>
+<fixed>1</fixed>
+</left-item>
+<right-item><text>&amp;#x820A;&amp;#x77F3;&amp;#x5668;&amp;#x6642;&amp;#x4EE3;&amp;#x665A;&amp;#x671F;&amp;#x3001;&amp;#x81FA;&amp;#x6771;&amp;#x516B;&amp;#x4ED9;&amp;#x6D1E;</text>
+<fixed>0</fixed>
+</right-item></pair>
+
+<pair>
+<left-item><text>&amp;#x5927;&amp;#x574C;&amp;#x5751;&amp;#x6587;&amp;#x5316; &amp;#x4EE3;&amp;#x8868;&amp;#x7279;&amp;#x5FB5;&amp;#x8207;&amp;#x907A;&amp;#x5740;</text>
+<fixed>1</fixed>
+</left-item>
+<right-item><text>&amp;#x65B0;&amp;#x77F3;&amp;#x5668;&amp;#x6642;&amp;#x4EE3;&amp;#x65E9;&amp;#x671F;&amp;#x3001;&amp;#x7C97;&amp;#x7D30;&amp;#x7E69;&amp;#x7D0B;&amp;#x9676;</text>
+<fixed>0</fixed>
+</right-item></pair>
+
+<pair>
+<left-item><text>&amp;#x5713;&amp;#x5C71;&amp;#x6587;&amp;#x5316; &amp;#x4EE3;&amp;#x8868;&amp;#x7279;&amp;#x5FB5;&amp;#x8207;&amp;#x907A;&amp;#x5740;</text>
+<fixed>1</fixed>
+</left-item>
+<right-item><text>&amp;#x65B0;&amp;#x77F3;&amp;#x5668;&amp;#x6642;&amp;#x4EE3;&amp;#x665A;&amp;#x671F;&amp;#x3001;&amp;#x5713;&amp;#x5C71;&amp;#x8C9D;&amp;#x585A;</text>
+<fixed>0</fixed>
+</right-item></pair>
+
+<pair>
+<left-item><text>&amp;#x5351;&amp;#x5357;&amp;#x6587;&amp;#x5316; &amp;#x4EE3;&amp;#x8868;&amp;#x7279;&amp;#x5FB5;&amp;#x8207;&amp;#x907A;&amp;#x5740;</text>
+<fixed>1</fixed>
+</left-item>
+<right-item><text>&amp;#x65B0;&amp;#x77F3;&amp;#x5668;&amp;#x6642;&amp;#x4EE3;&amp;#x665A;&amp;#x671F;&amp;#x3001;&amp;#x77F3;&amp;#x677F;&amp;#x68FA;&amp;#x8207;&amp;#x81FA;&amp;#x7063;&amp;#x7389;</text>
+<fixed>0</fixed>
+</right-item></pair>
+
+<pair>
+<left-item><text>&amp;#x5341;&amp;#x4E09;&amp;#x884C;&amp;#x6587;&amp;#x5316; &amp;#x4EE3;&amp;#x8868;&amp;#x7279;&amp;#x5FB5;&amp;#x8207;&amp;#x907A;&amp;#x5740;</text>
+<fixed>1</fixed>
+</left-item>
+<right-item><text>&amp;#x91D1;&amp;#x5C6C;&amp;#x5668;&amp;#x6642;&amp;#x4EE3;&amp;#x3001;&amp;#x516B;&amp;#x91CC;&amp;#x7149;&amp;#x9435;&amp;#x907A;&amp;#x5740;&amp;#x8207;&amp;#x53E4;&amp;#x9322;&amp;#x5E63;</text>
+<fixed>0</fixed>
+</right-item></pair>
+</matching-exercise>
+</data>
+
+<hotpot-config-file>
+<jmatch>
+<exercise-subtitle>&amp;#x914D;&amp;#x5C0D;&amp;#x7DF4;&amp;#x7FD2;</exercise-subtitle>
+<instructions>&amp;#x5C07;&amp;#x53F3;&amp;#x5074;&amp;#x7684;&amp;#x9805;&amp;#x76EE;&amp;#x8207;&amp;#x5DE6;&amp;#x5074;&amp;#x7684;&amp;#x9805;&amp;#x76EE;&amp;#x914D;&amp;#x5C0D;&amp;#x3002;</instructions>
+<next-ex-url>nextpage.htm</next-ex-url>
+<send-email>0</send-email>
+<show-limited-questions>0</show-limited-questions>
+<questions-to-show>1</questions-to-show>
+<shuffle-questions>1</shuffle-questions>
+<separate-javascript-file>0</separate-javascript-file>
+<next-caption>Next</next-caption>
+<delete-caption>Delete</delete-caption>
+<guess-correct>&amp;#x5B8C;&amp;#x5168;&amp;#x6B63;&amp;#x78BA;&amp;#x3002;</guess-correct>
+<guess-incorrect>&amp;#x7B54;&amp;#x6848;&amp;#x6709;&amp;#x8AA4;&amp;#xFF0C;&amp;#x518D;&amp;#x8A66;&amp;#x4E00;&amp;#x6B21;&amp;#x3002;</guess-incorrect>
+</jmatch>
+
+<global>
+<your-score-is>&amp;#x6210;&amp;#x7E3E;&amp;#xFF1A;</your-score-is>
+<correct-indicator>&amp;#x2714;</correct-indicator>
+<incorrect-indicator>&amp;#x2718;</incorrect-indicator>
+<process-for-rtl>0</process-for-rtl>
+<include-scorm-12>0</include-scorm-12>
+<times-up>&amp;#x6642;&amp;#x9593;&amp;#x5230;&amp;#xFF0C;&amp;#x505C;&amp;#x6B62;&amp;#x4F5C;&amp;#x7B54;&amp;#xFF01;</times-up>
+<check-caption>&amp;#x4EA4;&amp;#x5377;</check-caption>
+<ok-caption>OK</ok-caption>
+<next-ex-caption>=&amp;#x003E;</next-ex-caption>
+<back-caption>&amp;#x003C;=</back-caption>
+<contents-caption>Index</contents-caption>
+<include-next-ex>1</include-next-ex>
+<include-contents>1</include-contents>
+<include-back>1</include-back>
+<contents-url>contents.htm</contents-url>
+<graphic-url></graphic-url>
+<font-face>Geneva,Arial,sans-serif</font-face>
+<font-size>medium</font-size>
+<page-bg-color>#C0C0C0</page-bg-color>
+<title-color>#000000</title-color>
+<ex-bg-color>#FFFFFF</ex-bg-color>
+<text-color>#000000</text-color>
+<link-color>#0000FF</link-color>
+<vlink-color>#0000CC</vlink-color>
+<nav-bar-color>#000000</nav-bar-color>
+<formmail-url>http://yourserver.com/cgi-bin/FormMail.pl</formmail-url>
+<email>you@yourserver.com</email>
+<name-please>Please enter your name:</name-please>
+<user-string-1>one</user-string-1>
+<user-string-2>two</user-string-2>
+<user-string-3>three</user-string-3>
+<header-code></header-code>
+</global>
+</hotpot-config-file>
+</hotpot-jmatch-file>
